@@ -1,0 +1,11 @@
+﻿.env
+.env.*
+node_modules/
+__pycache__/
+*.log
+*.pt
+*.npy
+.vscode/
+.idea/
+dist/
+build/

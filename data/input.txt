@@ -1,0 +1,12 @@
+This is a tiny example dataset.
+It is intentionally small so you can verify the training loop works end to end.
+
+You should replace this with a larger text file to get better results.
+Ideas:
+- your own notes
+- public domain books
+- chat logs you have permission to use
+
+The model is a simple GPT-style Transformer trained to predict the next character.
+It will learn style, common words, and short patterns from the data you feed it.
+
